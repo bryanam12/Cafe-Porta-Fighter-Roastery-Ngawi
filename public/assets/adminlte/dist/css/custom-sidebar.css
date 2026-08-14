@@ -1,0 +1,45 @@
+/* Override utama untuk sidebar */
+.main-sidebar {
+  background-color: #4ED7F1 !important;
+}
+
+/* Warna teks putih untuk semua elemen */
+.main-sidebar,
+.main-sidebar *:not(.nav-treeview) {
+  color: white !important;
+}
+
+/* Warna teks untuk submenu */
+.nav-treeview .nav-link,
+.nav-treeview .nav-link p,
+.nav-treeview .nav-icon {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Warna saat hover */
+.nav-sidebar .nav-item:hover > .nav-link {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Warna active menu */
+.nav-sidebar .nav-item > .nav-link.active {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+  color: white !important;
+}
+
+/* User panel */
+.user-panel,
+.user-panel .info,
+.user-panel .info p {
+  color: white !important;
+}
+
+/* Icon */
+.nav-icon {
+  color: white !important;
+}
+
+/* Scrollbar */
+.sidebar-menu-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3) !important;
+}
